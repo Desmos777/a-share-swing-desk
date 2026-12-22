@@ -1,0 +1,53 @@
+# Python, environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+.runtime/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secret and local-only configuration
+.env
+.env.*
+*.dpapi
+*.pem
+*.key
+settings.json
+orders.csv
+positions.csv
+
+# Local databases, generated reports, screenshots and logs
+/data/
+/output/
+/rdagent/replays/
+/quant_data/*
+!/quant_data/__init__.py
+!/quant_data/sources.py
+*.sqlite3
+*.sqlite3-*
+*.db
+*.xlsx
+*.xls
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Compiled native artifacts (sources and build scripts live in native/)
+*.obj
+*.lib
+*.exp
+*.dll
+*.pdb
+*.o
+*.so
+*.dylib
+
+# Editors and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

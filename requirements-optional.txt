@@ -1,0 +1,2 @@
+# Optional: only needed for XGBoostModelTool in the tool workbench.
+xgboost==3.2.0

@@ -1,0 +1,4 @@
+# Python 3.11+ (Windows 10/11 recommended; the local desktop launcher is Windows-only)
+numpy==2.4.6
+openpyxl==3.1.5
+scipy==1.17.1

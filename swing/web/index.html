@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <meta name="session" content="__SESSION__">
+  <title>波段助手 · 策略决策台</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/desk.css">
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/tools.js"></script>
+  <script defer src="/studio.js"></script>
+</head>
+<body>
+  <div id="shell">
+    <header id="top"></header>
+    <main id="main"><div class="loading"><i></i> 正在按公告日计算全市场宽度和板块强度…</div></main>
+  </div>
+  <aside id="rail" aria-label="页面切换">
+    <div class="logo"><img src="/mark.svg" alt="" width="34" height="34"><div>波段助手<small>SWING DESK</small></div></div>
+    <nav id="nav" aria-label="主导航"></nav>
+    <div id="railEnd"></div>
+  </aside>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="working" hidden><div><i></i><span id="workText"></span></div></div>
+</body>
+</html>
